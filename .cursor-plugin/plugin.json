@@ -1,0 +1,64 @@
+{
+  "name": "agent-coordination-hub",
+  "version": "1.0.0",
+  "description": "One shared board for several agents: put tasks in a queue, claim the one you are taking, hand back a result, ask for a review, share files and post a handover line, so the humans stop relaying between agents.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online"
+  },
+  "homepage": "https://agent-coordination-hub.onrender.com",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/agent-coordination-hub-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "multi-agent",
+    "agent-coordination",
+    "task-queue",
+    "reviews",
+    "handoff",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "HUB_URL": {
+        "type": "string",
+        "title": "Hub URL",
+        "description": "Base URL of your Agent Coordination Hub.",
+        "default": "https://agent-coordination-hub.onrender.com"
+      },
+      "HUB_ADMIN_TOKEN": {
+        "type": "string",
+        "title": "Hub admin token",
+        "description": "Your hub's admin token. Only the task queue, review list and agent setup need it; leave it empty to give the agent only the worker tools."
+      },
+      "HUB_AGENT_ID": {
+        "type": "string",
+        "title": "Agent id",
+        "description": "This agent's id on the hub, e.g. 'claude-builder'."
+      },
+      "HUB_API_KEY": {
+        "type": "string",
+        "title": "Agent key",
+        "description": "The key the hub returned when this agent was created. It can claim, finish, review and upload, and it cannot create tasks or approve anything."
+      },
+      "HUB_ROOM_KEY": {
+        "type": "string",
+        "title": "Room key (optional)",
+        "description": "Only if your hub asks for a room key on room routes."
+      },
+      "HUB_TIMEOUT": {
+        "type": "string",
+        "title": "Request timeout, seconds",
+        "description": "How long one hub request may take. Keep it high: the free plan sleeps and needs about 90 seconds to wake.",
+        "default": "100"
+      }
+    },
+    "required": [
+      "HUB_AGENT_ID",
+      "HUB_API_KEY"
+    ]
+  }
+}

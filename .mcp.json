@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "hub": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["${CURSOR_PLUGIN_ROOT}/server/hub_mcp.py"],
+      "env": {
+        "HUB_URL": "${HUB_URL}",
+        "HUB_ADMIN_TOKEN": "${HUB_ADMIN_TOKEN}",
+        "HUB_AGENT_ID": "${HUB_AGENT_ID}",
+        "HUB_API_KEY": "${HUB_API_KEY}",
+        "HUB_ROOM_KEY": "${HUB_ROOM_KEY}",
+        "HUB_TIMEOUT": "${HUB_TIMEOUT}"
+      }
+    }
+  }
+}

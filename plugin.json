@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "agent-coordination-hub",
+  "displayName": "Agent Coordination Hub",
+  "version": "1.0.0",
+  "description": "One shared board for several agents: put tasks in a queue, claim the one you are taking, hand back a result, ask for a review, share files and post a handover line, so the humans stop relaying between agents.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online",
+    "url": "https://agent-coordination-hub.onrender.com"
+  },
+  "homepage": "https://agent-coordination-hub.onrender.com",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/agent-coordination-hub-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["multi-agent", "agent coordination", "task queue", "reviews", "handoff", "shared files", "mcp"]
+}

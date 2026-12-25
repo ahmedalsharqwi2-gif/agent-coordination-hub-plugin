@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "hub": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["${PLUGIN_ROOT}/server/hub_mcp.py"],
+      "env": {
+        "HUB_URL": "${HUB_URL}",
+        "HUB_ADMIN_TOKEN": "${HUB_ADMIN_TOKEN}",
+        "HUB_AGENT_ID": "${HUB_AGENT_ID}",
+        "HUB_API_KEY": "${HUB_API_KEY}",
+        "HUB_ROOM_KEY": "${HUB_ROOM_KEY}",
+        "HUB_TIMEOUT": "${HUB_TIMEOUT}"
+      }
+    }
+  }
+}
